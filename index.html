@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30-Maktab | Andijon viloyati, Marhamat tumani 30-sonli umumta'lim maktabi</title>
+    <!-- Google Fonts: Inter va Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0F2C59',
+                            light: '#1B427E',
+                            dark: '#091B38'
+                        },
+                        gold: {
+                            DEFAULT: '#F59E0B',
+                            hover: '#D97706',
+                            light: '#FEF3C7'
+                        },
+                        emerald: {
+                            DEFAULT: '#10B981',
+                            hover: '#059669',
+                            light: '#D1FAE5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Maxsus skrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0F2C59;
+            border-radius: 9999px;
+        }
+        .hero-pattern {
+            background-color: #0F2C59;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .modal-backdrop {
+            backdrop-filter: blur(4px);
+            animation: fadeIn 0.2s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-navy">
+
+    <!-- 1. YUQORI AXBOROT QATORI (TOP BAR) -->
+    <div class="bg-navy text-white text-xs sm:text-sm py-2.5 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 text-slate-200">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-gold"></i>
+                    <span>Andijon viloyati, Marhamat tumani, Mingtepa MFY, Mustaqillik ko'chasi 45-uy</span>
+                </span>
+                <span class="hidden lg:inline text-white/30">|</span>
+                <a href="tel:+998743923030" class="flex items-center gap-1.5 hover:text-gold transition">
+                    <i class="fa-solid fa-phone text-gold"></i>
+                    <span>+998 (74) 392-30-30</span>
+                </a>
+                <span class="hidden sm:inline text-white/30">|</span>
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-gold"></i>
+                    <span>Dush–Shan: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-slate-300 hidden sm:inline">Rasmiy sahifalar:</span>
+                <a href="https://t.me" target="_blank" aria-label="Telegram" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ASOSIY MENYU (STICKY HEADER) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logotip -->
+                <a href="#bosh-sahifa" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-navy flex items-center justify-center shadow-md group-hover:bg-navy-light transition relative overflow-hidden">
+                        <!-- Maxsus SVG Gerb/Kitob nishoni -->
+                        <svg class="w-8 h-8 text-gold" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 6L10 15V31C10 45.5 19.4 58.8 32 62C44.6 58.8 54 45.5 54 31V15L32 6Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+                            <path d="M21 26C25 24 29 25 32 27.5C35 25 39 24 43 26V41C39 39 35 40 32 42.5C29 40 25 39 21 41V26Z" fill="white"/>
+                            <circle cx="32" cy="18" r="3" fill="#10B981"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heading font-extrabold text-lg sm:text-xl text-navy tracking-tight leading-none">30-MAKTAB <span class="text-gold">|</span> Marhamat</span>
+                        <span class="block text-xs text-slate-500 font-medium mt-1">Andijon viloyati umumta'lim maktabi</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigatsiya -->
+                <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-slate-700">
+                    <a href="#bosh-sahifa" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Bosh sahifa</a>
+                    <a href="#maktab-haqida" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Maktab haqida</a>
+                    <a href="#dars-jadvali" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Sinflar va Dars jadvali</a>
+                    <a href="#togaraklar" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">To‘garaklar</a>
+                    <a href="#ustozlar" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Ustozlar</a>
+                    <a href="#kutubxona" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Elektron kutubxona</a>
+                    <a href="#yangiliklar" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Yangiliklar</a>
+                    <a href="#boglanish" class="hover:text-navy transition py-2 border-b-2 border-transparent hover:border-gold">Bog‘lanish</a>
+                </nav>
+
+                <!-- Harakat tugmasi va Mobil menyu tugmasi -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openAdmissionModal()" class="bg-emerald hover:bg-emerald-hover text-white font-semibold text-xs sm:text-sm px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl shadow-md hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-file-signature"></i>
+                        <span>1-sinfga onlayn ariza</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menyuni ochish" class="xl:hidden w-11 h-11 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy flex items-center justify-center transition">
+                        <i class="fa-solid fa-bars text-xl" id="mobile-menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Navigatsiya Menyusi -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#bosh-sahifa" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Bosh sahifa</a>
+            <a href="#maktab-haqida" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Maktab haqida</a>
+            <a href="#dars-jadvali" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Sinflar va Dars jadvali</a>
+            <a href="#togaraklar" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">To‘garaklarga yozilish</a>
+            <a href="#ustozlar" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Ustozlar</a>
+            <a href="#kutubxona" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Elektron kutubxona</a>
+            <a href="#yangiliklar" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Yangiliklar</a>
+            <a href="#boglanish" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Bog‘lanish</a>
+        </div>
+    </header>
+
+    <!-- 2. BOSH EKRAN (HERO BO'LIMI) -->
+    <section id="bosh-sahifa" class="hero-pattern relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32 text-white">
+        <!-- Dekorativ doiralar -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-10 w-72 h-72 bg-emerald/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Chap ustun: Matn va Tugmalar -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-gold">
+                        <span class="w-2 h-2 rounded-full bg-emerald animate-pulse"></span>
+                        <span>O‘zbekiston Respublikasi Maktabgacha va maktab ta'limi vazirligi tizimida</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                        Kelajak poydevori shu yerdan boshlanadi — <span class="text-gold">Marhamat tumani 30-umumta'lim maktabi</span>
+                    </h1>
+
+                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Zamonaviy sinfxonalar, raqamli IT va STEM laboratoriyalar, oliy toifali ustozlar jamoasi hamda har bir o‘quvchining intellektual va ma'naviy kamoloti uchun yaratilgan xavfsiz ta'lim muhiti.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#dars-jadvali" class="bg-gold hover:bg-gold-hover text-navy font-bold px-6 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition flex items-center gap-2.5">
+                            <i class="fa-regular fa-calendar-days"></i>
+                            <span>Dars jadvalini ko‘rish</span>
+                        </a>
+                        <a href="#togaraklar" class="bg-emerald hover:bg-emerald-hover text-white font-bold px-6 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition flex items-center gap-2.5">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>To‘garakka yozilish</span>
+                        </a>
+                        <a href="#maktab-haqida" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
+                            <span>Maktab bilan tanishish</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- O'ng ustun: Maktab rasmi va suzuvchi kartochkalar -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden border-4 border-white/15 shadow-2xl bg-navy-light">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80"
+                             onerror="this.src='https://placehold.co/800x600/0F2C59/FFFFFF?text=30-Maktab+Marhamat'"
+                             alt="Marhamat tumani 30-sonli umumta'lim maktabi o‘quvchilari"
+                             class="w-full h-[360px] sm:h-[420px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-slate-200">
+                            <span class="bg-navy/80 backdrop-blur px-3 py-1.5 rounded-lg border border-white/10">
+                                <i class="fa-solid fa-award text-gold mr-1.5"></i> Tumanning namunali ta'lim maskani
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Suzuvchi kartochka 1 -->
+                    <div class="hidden sm:flex items-center gap-3.5 bg-white text-navy p-4 rounded-2xl shadow-xl border border-slate-100 absolute -top-6 -left-6 max-w-xs">
+                        <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold flex items-center justify-center shrink-0 text-xl">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm leading-snug">Zamonaviy IT va STEM laboratoriyalar</p>
+                            <p class="text-xs text-slate-500 mt-0.5">Yuqori tezlikdagi internet va robototexnika</p>
+                        </div>
+                    </div>
+
+                    <!-- Suzuvchi kartochka 2 -->
+                    <div class="hidden sm:flex items-center gap-3.5 bg-white text-navy p-4 rounded-2xl shadow-xl border border-slate-100 absolute -bottom-6 -right-4 max-w-xs">
+                        <div class="w-12 h-12 rounded-xl bg-emerald/15 text-emerald flex items-center justify-center shrink-0 text-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm leading-snug">Davlat ta'lim standartlari asosida</p>
+                            <p class="text-xs text-slate-500 mt-0.5">Xavfsiz va sifatli bilim kafolati</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ASOSIY KO'RSATKICHLAR (STATISTIKA) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12 relative z-20">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Karta 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-lg border border-slate-100 flex items-center gap-4 hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-2xl bg-navy/10 text-navy flex items-center justify-center text-2xl shrink-0">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <div>
+                    <div class="text-3xl font-extrabold text-navy font-heading">850+</div>
+                    <div class="text-sm font-medium text-slate-500">O‘quvchilar soni</div>
+                </div>
+            </div>
+
+            <!-- Karta 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow-lg border border-slate-100 flex items-center gap-4 hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-2xl bg-gold/15 text-gold flex items-center justify-center text-2xl shrink-0">
+                    <i class="fa-solid fa-chalkboard"></i>
+                </div>
+                <div>
+                    <div class="text-3xl font-extrabold text-navy font-heading">32 ta</div>
+                    <div class="text-sm font-medium text-slate-500">Zamonaviy sinflar</div>
+                </div>
+            </div>
+
+            <!-- Karta 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow-lg border border-slate-100 flex items-center gap-4 hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-2xl bg-emerald/15 text-emerald flex items-center justify-center text-2xl shrink-0">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+                <div>
+                    <div class="text-3xl font-extrabold text-navy font-heading">65+</div>
+                    <div class="text-sm font-medium text-slate-500">Malakali o‘qituvchilar</div>
+                </div>
+            </div>
+
+            <!-- Karta 4 -->
+            <div class="bg-white rounded-2xl p-6 shadow-lg border border-slate-100 flex items-center gap-4 hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center text-2xl shrink-0">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                    <div class="text-3xl font-extrabold text-navy font-heading">95%</div>
+                    <div class="text-sm font-medium text-slate-500">OTMga kirish ko‘rsatkichi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. MAKTAB HAQIDA VA QABUL SHARTLARI -->
+    <section id="maktab-haqida" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-wider text-gold bg-gold/10 px-3.5 py-1.5 rounded-full">Ta'lim maskani haqida</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-3">Maktabimiz tarixi, imkoniyatlari va qabul tartibi</h2>
+                <p class="text-slate-600 mt-3 text-base">Andijon viloyati Marhamat tumanidagi 30-sonli umumiy o‘rta ta'lim maktabi 1986-yilda tashkil etilgan bo‘lib, 2023-yilda to‘liq kapital rekonstruksiya qilinib, zamonaviy jihozlar bilan ta'minlangan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Chap qism: Moddiy-texnik baza -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                    <h3 class="text-xl font-bold text-navy mb-2 flex items-center gap-2.5">
+                        <i class="fa-solid fa-school text-gold"></i>
+                        <span>Moddiy-texnik baza va infratuzilma</span>
+                    </h3>
+                    <p class="text-sm text-slate-600 mb-6">O‘quvchilarning nazariy bilimlarini amaliyot bilan mustahkamlash uchun barcha sharoitlar yaratilgan:</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-navy/20 transition">
+                            <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-computer"></i>
+                            </div>
+                            <h4 class="font-bold text-navy text-base">2 ta Zamonaviy IT xona</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">So‘nggi rusumdagi 40 ta kompyuter, interaktiv doskalar va 100 Mbit/s optik tolali internet.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-navy/20 transition">
+                            <div class="w-10 h-10 rounded-xl bg-emerald text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-flask-vial"></i>
+                            </div>
+                            <h4 class="font-bold text-navy text-base">Kimyo-biologiya laboratoriyasi</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Raqamli mikroskoplar, kimyoviy reaktivlar va xavfsiz tajriba o‘tkazish stendlari.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-navy/20 transition">
+                            <div class="w-10 h-10 rounded-xl bg-gold text-navy flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-basketball"></i>
+                            </div>
+                            <h4 class="font-bold text-navy text-base">Yopiq Sport zal va Stadion</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Basketbol, voleybol, kurash gilami hamda sun'iy qoplamali mini-futbol maydoni.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-navy/20 transition">
+                            <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-utensils"></i>
+                            </div>
+                            <h4 class="font-bold text-navy text-base">Faollar zali va Oshxona</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">220 o‘rinli zamonaviy faollar zali hamda 120 o‘rinli gigiyenik talablarga javob beruvchi oshxona.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- O'ng qism: Qabul shartlari (Interaktiv Tablar) -->
+                <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2.5">
+                        <i class="fa-solid fa-folder-open text-gold"></i>
+                        <span>Qabul shartlari va hujjatlar</span>
+                    </h3>
+
+                    <!-- Tab tugmalari -->
+                    <div class="grid grid-cols-2 gap-2 bg-white/10 p-1.5 rounded-xl mb-6">
+                        <button id="tab-btn-1sinf" onclick="switchAdmissionTab('1sinf')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-gold text-navy transition cursor-pointer">
+                            1-sinfga qabul
+                        </button>
+                        <button id="tab-btn-kochirish" onclick="switchAdmissionTab('kochirish')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer">
+                            Maktabga ko‘chib o‘tish
+                        </button>
+                    </div>
+
+                    <!-- Tab 1: 1-sinfga qabul -->
+                    <div id="tab-content-1sinf" class="space-y-4">
+                        <p class="text-xs sm:text-sm text-slate-300">2026/2027-o‘quv yilida 1-sinfga 7 yoshga to‘ladigan bolalar mikrohudud asosida qabul qilinadi:</p>
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald mt-1"></i>
+                                <span>Ota-onaning shaxsini tasdiqlovchi hujjat (Pasport yoki ID-karta) nusxasi;</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald mt-1"></i>
+                                <span>Bolaning tug‘ilganlik haqidagi guvohnomasi (metrika) nusxasi;</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald mt-1"></i>
+                                <span>Bolaning sog‘lig‘i to‘g‘risida tibbiy ma'lumotnoma (026/u va 063/u shakl);</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald mt-1"></i>
+                                <span>3,5 x 4,5 sm o‘lchamdagi 4 dona rangli fotosurat.</span>
+                            </li>
+                        </ul>
+                        <div class="pt-4">
+                            <button onclick="openAdmissionModal()" class="w-full bg-emerald hover:bg-emerald-hover text-white font-bold py-3.5 px-5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>1-sinfga onlayn ariza yuborish</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Ko'chib o'tish -->
+                    <div id="tab-content-kochirish" class="hidden space-y-4">
+                        <p class="text-xs sm:text-sm text-slate-300">Boshqa maktabdan 30-sonli umumta'lim maktabiga o‘qishni ko‘chirish uchun quyidagi hujjatlar taqdim etiladi:</p>
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                                <span>Maktab direktori nomiga ota-ona tomonidan yozilgan ariza;</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                                <span>Avvalgi maktabdan berilgan o‘quvchining shaxsiy hujjatlar yig‘majildi (tabel);</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                                <span>Yashash joyidan (Mingtepa yoki qo‘shni MFY) ma'lumotnoma;</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                                <span>Ota-ona pasporti va o‘quvchi guvohnomasi nusxasi.</span>
+                            </li>
+                        </ul>
+                        <div class="pt-4">
+                            <a href="#boglanish" class="w-full bg-gold hover:bg-gold-hover text-navy font-bold py-3.5 px-5 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>Qabul komissiyasi bilan bog‘lanish</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SINFLARNI KO'RISH VA DARS JADVALI (INTERAKTIV BO'LIM) -->
+    <section id="dars-jadvali" class="py-20 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy bg-navy/10 px-3.5 py-1.5 rounded-full">O‘quv jarayoni</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-3">Sinflar va Haftalik Dars Jadvali</h2>
+                <p class="text-slate-600 mt-3">Ta'lim bosqichini va sinfni tanlang — sinf rahbari, xona raqami hamda Dushanbadan Shanbagacha bo‘lgan haftalik dars jadvalini ko‘ring.</p>
+            </div>
+
+            <!-- Bosqich filtrlari -->
+            <div class="flex flex-wrap justify-center gap-3 mb-6">
+                <button onclick="selectStage('boshlangich')" id="stage-boshlangich" class="stage-btn px-5 py-2.5 rounded-xl font-bold text-sm bg-navy text-white shadow-md transition cursor-pointer">
+                    Boshlang‘ich (1–4-sinflar)
+                </button>
+                <button onclick="selectStage('orta')" id="stage-orta" class="stage-btn px-5 py-2.5 rounded-xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    O‘rta (5–9-sinflar)
+                </button>
+                <button onclick="selectStage('yuqori')" id="stage-yuqori" class="stage-btn px-5 py-2.5 rounded-xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    Yuqori (10–11-sinflar)
+                </button>
+            </div>
+
+            <!-- Aniq sinf tugmalari (JS orqali to'ldiriladi) -->
+            <div id="class-buttons-container" class="flex flex-wrap justify-center gap-2.5 mb-10">
+                <!-- Dinamik tugmalar -->
+            </div>
+
+            <!-- Tanlangan sinf ma'lumotlari kartasi -->
+            <div id="class-info-card" class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
+                    <div class="flex items-center gap-4">
+                        <div id="selected-class-badge" class="w-16 h-16 rounded-2xl bg-navy text-gold font-heading font-extrabold text-2xl flex items-center justify-center shadow">
+                            1-"A"
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase">Tanlangan sinf</span>
+                            <h3 id="selected-class-title" class="text-xl font-extrabold text-navy">1-"A" sinf</h3>
+                            <span id="selected-class-shift" class="inline-block mt-1 text-xs font-semibold bg-emerald/15 text-emerald px-2.5 py-0.5 rounded-full">1-smena (08:00)</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
+                        <span class="text-xs text-slate-500 block">Sinf rahbari:</span>
+                        <p id="selected-class-teacher" class="font-bold text-navy text-sm sm:text-base mt-0.5">Karimova Dilnoza Rustamovna</p>
+                        <span id="selected-class-subject" class="text-xs text-gold font-semibold">Boshlang‘ich ta'lim o‘qituvchisi</span>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
+                        <span class="text-xs text-slate-500 block">Sinf rahbari telefoni:</span>
+                        <a id="selected-class-phone" href="tel:+998901234567" class="font-bold text-navy text-sm sm:text-base mt-0.5 flex items-center gap-2 hover:text-emerald">
+                            <i class="fa-solid fa-phone text-emerald text-xs"></i>
+                            <span>+998 (90) 215-44-10</span>
+                        </a>
+                        <span class="text-xs text-slate-400">Ish vaqtida bog‘lanish mumkin</span>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs text-slate-500 block">O‘quvchilar soni</span>
+                            <p id="selected-class-students" class="font-extrabold text-navy text-lg">28 nafar</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-xs text-slate-500 block">Xona raqami</span>
+                            <p id="selected-class-room" class="font-extrabold text-gold bg-navy px-3 py-1 rounded-lg text-sm mt-0.5">104-xona</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Haftalik Dars Jadvali (Dushanba - Shanba) -->
+            <div id="timetable-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- JS orqali Dushanba - Shanba kunlari jadvali chiqariladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. QO'SHIMCHA DARSLAR VA TO'GARAKLARGA ONLAYN YOZILISH -->
+    <section id="togaraklar" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald bg-emerald/10 px-3.5 py-1.5 rounded-full">Bepul va chuqurlashtirilgan mashg‘ulotlar</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-3">Fan va Sport To‘garaklari</h2>
+                    <p class="text-slate-600 mt-2 max-w-2xl">Farzandingizning qiziqishi va iqtidorini rivojlantirish uchun maktabimizdagi to‘garaklarga onlayn ro‘yxatdan o‘ting.</p>
+                </div>
+                <button onclick="openClubModal('')" class="bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl shadow transition flex items-center gap-2 cursor-pointer shrink-0">
+                    <i class="fa-solid fa-pen-to-square text-gold"></i>
+                    <span>Tezkor ariza yuborish</span>
+                </button>
+            </div>
+
+            <!-- To'garaklar kartochkalari (JS orqali dinamik yangilanadi) -->
+            <div id="clubs-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Kartochkalar JS bilan yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. RAHBARIYAT VA USTOZLAR JAMOASI -->
+    <section id="ustozlar" class="py-20 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-gold bg-gold/10 px-3.5 py-1.5 rounded-full">Pedagogik jamoa</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-3">Rahbariyat va Tajribali Ustozlarimiz</h2>
+                <p class="text-slate-600 mt-3">Maktabimizda xalq ta'limi a'lochilari, oliy va birinchi malaka toifasiga ega fidoyi pedagoglar faoliyat yuritadi.</p>
+            </div>
+
+            <!-- Ustozlar filtri -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12">
+                <button onclick="filterTeachers('all')" class="teacher-filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-navy text-white shadow transition cursor-pointer" data-filter="all">Barchasi</button>
+                <button onclick="filterTeachers('rahbariyat')" class="teacher-filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer" data-filter="rahbariyat">Rahbariyat</button>
+                <button onclick="filterTeachers('aniq')" class="teacher-filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer" data-filter="aniq">Aniq fanlar</button>
+                <button onclick="filterTeachers('tillar')" class="teacher-filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer" data-filter="tillar">Xorijiy tillar</button>
+                <button onclick="filterTeachers('boshlangich')" class="teacher-filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer" data-filter="boshlangich">Boshlang‘ich ta'lim</button>
+            </div>
+
+            <!-- Ustozlar ro'yxati -->
+            <div id="teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- JS orqali chiqariladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ELEKTRON KUTUBXONA VA O'QUV RESURSLARI -->
+    <section id="kutubxona" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-navy bg-navy/10 px-3.5 py-1.5 rounded-full">Raqamli ta'lim resurslari</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-3">Elektron Kutubxona</h2>
+                    <p class="text-slate-600 mt-2">Darsliklar, o‘zbek va jahon badiiy adabiyoti hamda DTM test to‘plamlarini onlayn o‘qing yoki yuklab oling.</p>
+                </div>
+
+                <!-- Kutubxona filtri -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterBooks('all')" class="book-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white transition cursor-pointer" data-cat="all">Barchasi</button>
+                    <button onclick="filterBooks('darslik')" class="book-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="darslik">Darsliklar</button>
+                    <button onclick="filterBooks('badiiy')" class="book-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="badiiy">Badiiy adabiyot</button>
+                    <button onclick="filterBooks('dtm')" class="book-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="dtm">DTM / Testlar</button>
+                </div>
+            </div>
+
+            <div id="books-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- JS orqali chiqariladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FAXRIY O'QUVCHILAR VA YUTUQLARIMIZ -->
+    <section class="py-20 bg-navy text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-80 h-80 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy bg-gold px-3.5 py-1.5 rounded-full">Maktabimiz faxri</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-3">Faxriy O‘quvchilar va Yutuqlarimiz</h2>
+                <p class="text-slate-300 mt-3">Fan olimpiadalari g‘oliblari, sport chempionlari va muddatidan oldin nufuzli oliygohlarga talaba bo‘lgan bitiruvchilarimiz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Faxriy o'quvchi 1 -->
+                <div class="bg-white/10 backdrop-blur border border-white/15 rounded-3xl p-6 hover:bg-white/15 transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=200&q=80"
+                             onerror="this.src='https://placehold.co/150x150/F59E0B/0F2C59?text=M.A'"
+                             alt="Mirzayeva Asalxon" class="w-16 h-16 rounded-2xl object-cover border-2 border-gold">
+                        <div>
+                            <span class="text-xs font-bold text-gold uppercase">Respublika olimpiadasi</span>
+                            <h3 class="font-bold text-lg">Mirzayeva Asalxon</h3>
+                            <p class="text-xs text-slate-300">11-"A" sinf o‘quvchisi</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-200 leading-relaxed mb-4">Matematika fanidan Respublika fan olimpiadasining viloyat bosqichida 1-o‘rin sohibasi va IELTS 7.5 sertifikati egasi.</p>
+                    <div class="inline-flex items-center gap-2 bg-emerald/20 text-emerald border border-emerald/30 px-3 py-1 rounded-lg text-xs font-bold">
+                        <i class="fa-solid fa-trophy"></i>
+                        <span>Oltin medal sohibasi</span>
+                    </div>
+                </div>
+
+                <!-- Faxriy o'quvchi 2 -->
+                <div class="bg-white/10 backdrop-blur border border-white/15 rounded-3xl p-6 hover:bg-white/15 transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80"
+                             onerror="this.src='https://placehold.co/150x150/10B981/FFFFFF?text=T.B'"
+                             alt="Tursunov Bekzod" class="w-16 h-16 rounded-2xl object-cover border-2 border-emerald">
+                        <div>
+                            <span class="text-xs font-bold text-emerald uppercase">Muddatidan oldin talaba</span>
+                            <h3 class="font-bold text-lg">Tursunov Bekzod</h3>
+                            <p class="text-xs text-slate-300">2026-yil bitiruvchisi</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-200 leading-relaxed mb-4">Informatika va dasturlash yo‘nalishida xalqaro tanlov g‘olibi. Toshkent Axborot Texnologiyalari Universitetiga davlat granti asosida qabul qilingan.</p>
+                    <div class="inline-flex items-center gap-2 bg-gold/20 text-gold border border-gold/30 px-3 py-1 rounded-lg text-xs font-bold">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>100% Davlat granti</span>
+                    </div>
+                </div>
+
+                <!-- Faxriy o'quvchi 3 -->
+                <div class="bg-white/10 backdrop-blur border border-white/15 rounded-3xl p-6 hover:bg-white/15 transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+                             onerror="this.src='https://placehold.co/150x150/F59E0B/0F2C59?text=Q.M'"
+                             alt="Qodirova Madinabonu" class="w-16 h-16 rounded-2xl object-cover border-2 border-gold">
+                        <div>
+                            <span class="text-xs font-bold text-gold uppercase">Sport chempioni</span>
+                            <h3 class="font-bold text-lg">Qodirova Madinabonu</h3>
+                            <p class="text-xs text-slate-300">9-"B" sinf o‘quvchisi</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-200 leading-relaxed mb-4">Shaxmat va sportning kurash turi bo‘yicha Andijon viloyati kubogi g‘olibasi, "Umid nihollari" sport o‘yinlari sovrindori.</p>
+                    <div class="inline-flex items-center gap-2 bg-blue-400/20 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-lg text-xs font-bold">
+                        <i class="fa-solid fa-medal"></i>
+                        <span>Viloyat chempioni</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. SO'NGGI YANGILIKLAR, TADBIRLAR KALENDARI VA FOTOGALEREYA -->
+    <section id="yangiliklar" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Yangiliklar (8 ustun) -->
+                <div class="lg:col-span-8">
+                    <div class="mb-8">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold bg-gold/10 px-3.5 py-1.5 rounded-full">Maktab hayoti</span>
+                        <h2 class="text-3xl font-extrabold text-navy mt-2">So‘nggi Yangiliklar</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="news-grid">
+                        <!-- JS orqali yangiliklar yuklanadi -->
+                    </div>
+                </div>
+
+                <!-- Tadbirlar kalendari (4 ustun) -->
+                <div class="lg:col-span-4">
+                    <div class="bg-slate-50 rounded-3xl p-6 border border-slate-200 sticky top-24">
+                        <h3 class="text-xl font-extrabold text-navy mb-5 flex items-center gap-2.5">
+                            <i class="fa-regular fa-calendar-check text-emerald"></i>
+                            <span>Tadbirlar kalendari</span>
+                        </h3>
+
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex gap-4 items-center">
+                                <div class="w-14 h-14 rounded-xl bg-navy text-white flex flex-col items-center justify-center shrink-0">
+                                    <span class="text-lg font-extrabold leading-none text-gold">05</span>
+                                    <span class="text-[11px] uppercase mt-1">Dekabr</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy text-sm">Umummaktab ota-onalar majlisi</h4>
+                                    <p class="text-xs text-slate-500 mt-1"><i class="fa-regular fa-clock mr-1"></i> 14:00 | Faollar zali</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex gap-4 items-center">
+                                <div class="w-14 h-14 rounded-xl bg-emerald text-white flex flex-col items-center justify-center shrink-0">
+                                    <span class="text-lg font-extrabold leading-none">12</span>
+                                    <span class="text-[11px] uppercase mt-1">Dekabr</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy text-sm">"Ochiq eshiklar kuni" va ko‘rgazma</h4>
+                                    <p class="text-xs text-slate-500 mt-1"><i class="fa-regular fa-clock mr-1"></i> 10:00 | IT va STEM markazi</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex gap-4 items-center">
+                                <div class="w-14 h-14 rounded-xl bg-gold text-navy flex flex-col items-center justify-center shrink-0">
+                                    <span class="text-lg font-extrabold leading-none">19</span>
+                                    <span class="text-[11px] uppercase mt-1 font-bold">Dekabr</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy text-sm">Maktab birinchiligi: Voleybol va Shaxmat</h4>
+                                    <p class="text-xs text-slate-500 mt-1"><i class="fa-regular fa-clock mr-1"></i> 13:30 | Katta sport zal</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fotogalereya -->
+            <div class="mt-20 pt-14 border-t border-slate-200">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-wider text-navy bg-navy/10 px-3.5 py-1.5 rounded-full">Fotolavhalar</span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-navy mt-2">Maktab Hayotidan Fotogalereya</h3>
+                    <p class="text-sm text-slate-600 mt-1">Kattalashtirib ko‘rish uchun istalgan rasm ustiga bosing</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div onclick="openLightbox('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85', 'Matematika va mantiq dars jarayoni')" class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-[4/3] bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x450/0F2C59/FFFFFF?text=Dars+jarayoni'" alt="Dars jarayoni" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-navy/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                            <i class="fa-solid fa-magnifying-glass-plus text-2xl text-gold"></i>
+                        </div>
+                    </div>
+
+                    <div onclick="openLightbox('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=85', 'IT va Robototexnika to‘garagi mashg‘ulotlari')" class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-[4/3] bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x450/0F2C59/FFFFFF?text=Robototexnika'" alt="Robototexnika" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-navy/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                            <i class="fa-solid fa-magnifying-glass-plus text-2xl text-gold"></i>
+                        </div>
+                    </div>
+
+                    <div onclick="openLightbox('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85', 'Kimyo va biologiya laboratoriyasida amaliy tajriba')" class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-[4/3] bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x450/0F2C59/FFFFFF?text=Laboratoriya'" alt="Laboratoriya" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-navy/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                            <i class="fa-solid fa-magnifying-glass-plus text-2xl text-gold"></i>
+                        </div>
+                    </div>
+
+                    <div onclick="openLightbox('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=85', 'Maktab axborot-resurs markazi va kutubxonasi')" class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-[4/3] bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x450/0F2C59/FFFFFF?text=Kutubxona'" alt="Kutubxona" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-navy/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                            <i class="fa-solid fa-magnifying-glass-plus text-2xl text-gold"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. OTA-ONALAR UCHUN SAVOL-JAVOBLAR (FAQ) VA BOG'LANISH -->
+    <section id="boglanish" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- FAQ Bloki -->
+            <div class="max-w-3xl mx-auto mb-20">
+                <div class="text-center mb-10">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald bg-emerald/10 px-3.5 py-1.5 rounded-full">Ko‘p beriladigan savollar</span>
+                    <h2 class="text-3xl font-extrabold text-navy mt-3">Ota-onalar uchun savol-javoblar</h2>
+                </div>
+
+                <div class="space-y-3" id="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(1)" class="w-full px-6 py-4 text-left flex justify-between items-center font-bold text-navy hover:bg-slate-50 transition cursor-pointer">
+                            <span>Maktabda dars vaqtlari va smenalar qanday tashkil etilgan?</span>
+                            <i id="faq-icon-1" class="fa-solid fa-chevron-down text-gold transition-transform"></i>
+                        </button>
+                        <div id="faq-ans-1" class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Maktabimizda o‘quv jarayoni 2 smenada olib boriladi. 1-smena darslari soat 08:00 da boshlanib, 12:35 da yakunlanadi (1–4-sinflar va 9–11-sinflar). 2-smena darslari soat 13:00 da boshlanadi (5–8-sinflar). Har bir dars davomiyligi 45 daqiqa.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(2)" class="w-full px-6 py-4 text-left flex justify-between items-center font-bold text-navy hover:bg-slate-50 transition cursor-pointer">
+                            <span>Yagona maktab formasi bo‘yicha talablar qanday?</span>
+                            <i id="faq-icon-2" class="fa-solid fa-chevron-down text-gold transition-transform"></i>
+                        </button>
+                        <div id="faq-ans-2" class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            O‘quvchilar uchun to‘q ko‘k rangdagi klassik kostyum-shim (qiz bolalar uchun to‘q ko‘k yubka/sarafan) va oq rangdagi ko‘ylak tavsiya etiladi. Jismoniy tarbiya darslari uchun sport kiyimi va krossovka bo‘lishi shart.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(3)" class="w-full px-6 py-4 text-left flex justify-between items-center font-bold text-navy hover:bg-slate-50 transition cursor-pointer">
+                            <span>Elektron kundalik (eMaktab) tizimiga qanday ulanish mumkin?</span>
+                            <i id="faq-icon-3" class="fa-solid fa-chevron-down text-gold transition-transform"></i>
+                        </button>
+                        <div id="faq-ans-3" class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Har bir o‘quvchi va ota-onaga sinf rahbari tomonidan shaxsiy login va vaqtinchalik parol taqdim etiladi. Shuningdek, OneID tizimi orqali ham eMaktab.uz platformasiga kirib farzandingizning baholari va davomatini kuzatib borishingiz mumkin.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(4)" class="w-full px-6 py-4 text-left flex justify-between items-center font-bold text-navy hover:bg-slate-50 transition cursor-pointer">
+                            <span>Boshlang‘ich sinf o‘quvchilari uchun ovqatlanish tizimi bormi?</span>
+                            <i id="faq-icon-4" class="fa-solid fa-chevron-down text-gold transition-transform"></i>
+                        </button>
+                        <div id="faq-ans-4" class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Ha, 1–4-sinf o‘quvchilari davlat dasturi asosida har kuni bepul sog‘lom nonushta (kefir/sut, bulochka, meva va sharbat) bilan ta'minlanadi. Bundan tashqari, maktab oshxonasida issiq taomlar tashkil etilgan.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bog'lanish va Direktor virtual qabulxonasi -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Chap ustun: Manzil, telefonlar va Xarita -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-navy mb-2">Biz bilan bog‘laning</h3>
+                        <p class="text-sm text-slate-600 mb-6">Savol va takliflaringiz bo‘lsa, quyidagi aloqa vositalari orqali murojaat qilishingiz mumkin.</p>
+
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-navy/10 text-navy flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-500 block">Manzilimiz:</span>
+                                    <p class="font-bold text-navy text-sm">Andijon viloyati, Marhamat tumani, Mingtepa MFY, Mustaqillik ko'chasi 45-uy</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-emerald/15 text-emerald flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-500 block">Ishonch telefoni va Qabulxona:</span>
+                                    <p class="font-bold text-navy text-sm">+998 (74) 392-30-30 | +998 (90) 540-30-30</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center shrink-0">
+                                    <i class="fa-brands fa-telegram"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-500 block">Rasmiy Telegram kanal:</span>
+                                    <a href="https://t.me" target="_blank" class="font-bold text-blue-600 hover:underline text-sm">@marhamat_30maktab</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interaktiv Marhamat tumani xarita kartasi -->
+                    <div class="rounded-2xl overflow-hidden border border-slate-200 relative bg-slate-100 h-56">
+                        <svg class="w-full h-full" viewBox="0 0 500 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="500" height="260" fill="#E2E8F0"/>
+                            <!-- Yo'llar -->
+                            <path d="M0 140 Q 180 120, 500 155" stroke="#FFFFFF" stroke-width="14"/>
+                            <path d="M230 0 L 265 260" stroke="#FFFFFF" stroke-width="12"/>
+                            <path d="M60 40 L 420 220" stroke="#CBD5E1" stroke-width="6" stroke-dasharray="8 6"/>
+                            <!-- Yashil hududlar -->
+                            <rect x="40" y="30" width="130" height="75" rx="12" fill="#BBF7D0"/>
+                            <rect x="300" y="170" width="160" height="65" rx="12" fill="#BBF7D0"/>
+                            <!-- Matnlar -->
+                            <text x="55" y="72" fill="#166534" font-size="12" font-weight="bold" font-family="sans-serif">Mingtepa bog‘i</text>
+                            <text x="285" y="132" fill="#475569" font-size="11" font-weight="bold" font-family="sans-serif">Mustaqillik ko‘chasi</text>
+                            <!-- Maktab nuqtasi -->
+                            <circle cx="248" cy="135" r="26" fill="#0F2C59" fill-opacity="0.18"/>
+                            <circle cx="248" cy="135" r="10" fill="#F59E0B" stroke="#0F2C59" stroke-width="3"/>
+                            <rect x="155" y="78" width="186" height="34" rx="8" fill="#0F2C59"/>
+                            <text x="168" y="99" fill="#FFFFFF" font-size="12" font-weight="bold" font-family="sans-serif">30-Maktab (Marhamat)</text>
+                        </svg>
+                        <a href="https://maps.google.com/?q=Marhamat,Andijan,Uzbekistan" target="_blank" class="absolute bottom-3 right-3 bg-white/95 hover:bg-white text-navy text-xs font-bold px-3 py-1.5 rounded-lg shadow flex items-center gap-1.5">
+                            <i class="fa-solid fa-diamond-turn-right text-emerald"></i>
+                            <span>Xaritada ochish</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- O'ng ustun: Direktor virtual qabulxonasi -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-navy text-gold flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-navy">Direktor virtual qabulxonasi</h3>
+                            <p class="text-xs sm:text-sm text-slate-500">Murojaatingiz to‘g‘ridan-to‘g‘ri maktab direktori nazoratiga kelib tushadi</p>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1.5">F.I.Sh. (To‘liq ismingiz) *</label>
+                                <input type="text" id="contact-name" required placeholder="Masalan: Aliyev Sardorbek" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:ring-2 focus:ring-navy/20 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1.5">Telefon raqamingiz *</label>
+                                <input type="tel" id="contact-phone" required placeholder="+998 (90) 123-45-67" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:ring-2 focus:ring-navy/20 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5">Murojaat turi *</label>
+                            <select id="contact-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:ring-2 focus:ring-navy/20 outline-none text-sm bg-white">
+                                <option value="Taklif va mulohaza">Taklif va mulohaza</option>
+                                <option value="Qabul masalalari bo‘yicha">Qabul masalalari bo‘yicha</option>
+                                <option value="O‘quv jarayoni va darslar">O‘quv jarayoni va darslar</option>
+                                <option value="Rahbariyat qabuliga yozilish">Rahbariyat qabuliga yozilish</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5">Murojaat matni *</label>
+                            <textarea id="contact-message" rows="4" required placeholder="Savolingiz yoki taklifingizni batafsil yozing..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:ring-2 focus:ring-navy/20 outline-none text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full sm:w-auto bg-navy hover:bg-navy-light text-white font-bold px-8 py-3.5 rounded-xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-paper-plane text-gold"></i>
+                            <span>Murojaatni yuborish</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. PASTKI QISM (FOOTER) -->
+    <footer class="bg-navy-dark text-slate-300 pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- 1-ustun -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-navy flex items-center justify-center border border-white/15">
+                            <i class="fa-solid fa-graduation-cap text-gold text-xl"></i>
+                        </div>
+                        <span class="font-heading font-extrabold text-lg text-white">30-MAKTAB <span class="text-gold">|</span> Marhamat</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        Andijon viloyati, Marhamat tumani 30-sonli umumiy o‘rta ta'lim maktabi — zamonaviy bilimlar, yuksak ma'naviyat va kelajak kasblari maskani.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="https://t.me" target="_blank" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-gold hover:text-navy flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2-ustun -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Tezkor havolalar</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#bosh-sahifa" class="hover:text-gold transition">Bosh sahifa</a></li>
+                        <li><a href="#maktab-haqida" class="hover:text-gold transition">Maktab haqida va Qabul</a></li>
+                        <li><a href="#dars-jadvali" class="hover:text-gold transition">Sinflar va Dars jadvali</a></li>
+                        <li><a href="#togaraklar" class="hover:text-gold transition">To‘garaklarga yozilish</a></li>
+                        <li><a href="#ustozlar" class="hover:text-gold transition">Rahbariyat va Ustozlar</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3-ustun -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Davlat ta'lim portallari</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="https://emaktab.uz" target="_blank" class="hover:text-gold transition flex items-center gap-2"><i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i> eMaktab.uz (Elektron kundalik)</a></li>
+                        <li><a href="https://uzedu.uz" target="_blank" class="hover:text-gold transition flex items-center gap-2"><i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i> Uzedu.uz (Ta'lim vazirligi)</a></li>
+                        <li><a href="https://edu.uz" target="_blank" class="hover:text-gold transition flex items-center gap-2"><i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i> Edu.uz (Oliy ta'lim portali)</a></li>
+                        <li><a href="https://lex.uz" target="_blank" class="hover:text-gold transition flex items-center gap-2"><i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i> Lex.uz (Qonunchilik bazasi)</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4-ustun -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Ishonch telefoni</h4>
+                    <p class="text-sm text-slate-400 mb-2">Maktab qabulxonasi:</p>
+                    <a href="tel:+998743923030" class="text-xl font-extrabold text-gold block mb-4">+998 (74) 392-30-30</a>
+                    <p class="text-xs text-slate-400">Dushanba – Shanba: 08:00 dan 18:00 gacha</p>
+                    <p class="text-xs text-slate-400 mt-1">Yakshanba: Dam olish kuni</p>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs sm:text-sm text-slate-400">
+                © 2026 Andijon viloyati, Marhamat tumani 30-sonli umumta'lim maktabi. Barcha huquqlar himoyalangan.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL OYNALAR (1-SINF ARIZA, TO'GARAK, YANGILIK, KITOB, LIGHTBOX, XABAR) -->
+    <!-- ===================================================================== -->
+
+    <!-- MODAL 1: 1-SINFGA ONLAYN ARIZA -->
+    <div id="admission-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 modal-backdrop flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('admission-modal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-emerald/15 text-emerald flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-file-signature"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-extrabold text-navy">1-sinfga onlayn ariza</h3>
+                    <p class="text-xs text-slate-500">2026/2027-o‘quv yili uchun dastlabki ro‘yxatga olish</p>
+                </div>
+            </div>
+
+            <form id="admission-form" onsubmit="handleAdmissionSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Bolaning F.I.Sh. *</label>
+                    <input type="text" id="child-name" required placeholder="Masalan: Rahimov Javohir Akmal o‘g‘li" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Tug‘ilgan sanasi *</label>
+                        <input type="date" id="child-dob" required value="2019-05-15" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Ta'lim tili *</label>
+                        <select id="child-lang" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm bg-white">
+                            <option value="O‘zbek tili">O‘zbek tili</option>
+                            <option value="Rus tili">Rus tili</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Ota-onaning F.I.Sh. *</label>
+                    <input type="text" id="parent-name" required placeholder="Masalan: Rahimov Akmal Sobirovich" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Bog‘lanish uchun telefon raqam *</label>
+                    <input type="tel" id="parent-phone" required placeholder="+998 (90) 123-45-67" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Yashash manzili (MFY) *</label>
+                    <input type="text" id="parent-address" required placeholder="Mingtepa MFY, 12-uy" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+
+                <button type="submit" class="w-full bg-emerald hover:bg-emerald-hover text-white font-bold py-3.5 rounded-xl shadow-lg transition cursor-pointer mt-2">
+                    Arizani tasdiqlash va yuborish
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 2: TO'GARAKKA YOZILISH -->
+    <div id="club-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 modal-backdrop flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeModal('club-modal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gold/20 text-gold flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-extrabold text-navy">To‘garakka onlayn yozilish</h3>
+                    <p class="text-xs text-slate-500">Ma'lumotlarni to‘ldiring va o‘rin band qiling</p>
+                </div>
+            </div>
+
+            <form id="club-form" onsubmit="handleClubSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">O‘quvchining F.I.Sh. *</label>
+                    <input type="text" id="club-student-name" required placeholder="Masalan: Karimova Munisa" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">O‘quvchining sinfi *</label>
+                    <select id="club-student-grade" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm bg-white">
+                        <option value="1-4-sinflar">Boshlang‘ich (1–4-sinflar)</option>
+                        <option value="5-sinf">5-sinf</option>
+                        <option value="6-sinf">6-sinf</option>
+                        <option value="7-sinf" selected>7-sinf</option>
+                        <option value="8-sinf">8-sinf</option>
+                        <option value="9-sinf">9-sinf</option>
+                        <option value="10-11-sinflar">Yuqori (10–11-sinflar)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Tanlangan dars / to‘garak *</label>
+                    <select id="club-select" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm bg-white font-semibold text-navy">
+                        <!-- JS orqali to'garaklar qo'shiladi -->
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Ota-onaning telefon raqami *</label>
+                    <input type="tel" id="club-parent-phone" required placeholder="+998 (90) 987-65-43" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy outline-none text-sm">
+                </div>
+
+                <button type="submit" class="w-full bg-emerald hover:bg-emerald-hover text-white font-bold py-3.5 rounded-xl shadow-lg transition cursor-pointer mt-2">
+                    Arizani yuborish
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: YANGILIKNI BATAFSIL O'QISH -->
+    <div id="news-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 modal-backdrop flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl relative max-h-[90vh] flex flex-col">
+            <button onclick="closeModal('news-modal')" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-navy shadow flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img id="news-modal-img" src="" alt="" class="w-full h-64 object-cover">
+            <div class="p-6 sm:p-8 overflow-y-auto">
+                <span id="news-modal-date" class="text-xs font-bold text-gold bg-navy px-3 py-1 rounded-full"></span>
+                <h3 id="news-modal-title" class="text-2xl font-extrabold text-navy mt-3 mb-4"></h3>
+                <p id="news-modal-body" class="text-slate-600 text-sm sm:text-base leading-relaxed space-y-3"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: ELEKTRON KITOB KO'RISH (PREVIEW) -->
+    <div id="book-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 modal-backdrop flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeModal('book-modal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span id="book-modal-tag" class="text-xs font-bold uppercase text-emerald bg-emerald/10 px-3 py-1 rounded-full"></span>
+            <h3 id="book-modal-title" class="text-xl sm:text-2xl font-extrabold text-navy mt-3"></h3>
+            <p id="book-modal-author" class="text-xs text-slate-500 mt-1 mb-4"></p>
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-sm text-slate-700 leading-relaxed mb-6">
+                <p class="font-bold text-navy mb-1">Annotatsiya va mundarija:</p>
+                <p id="book-modal-desc"></p>
+            </div>
+            <div class="flex gap-3">
+                <button onclick="simulateDownload()" class="flex-1 bg-navy hover:bg-navy-light text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-download text-gold"></i>
+                    <span>PDF yuklab olish (14.2 MB)</span>
+                </button>
+                <button onclick="closeModal('book-modal')" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 5: FOTOGALEREYA LIGHTBOX -->
+    <div id="lightbox-modal" onclick="closeModal('lightbox-modal')" class="hidden fixed inset-0 z-50 bg-slate-950/90 modal-backdrop flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="max-w-4xl w-full relative">
+            <button onclick="closeModal('lightbox-modal')" class="absolute -top-12 right-0 text-white hover:text-gold text-2xl cursor-pointer">
+                <i class="fa-solid fa-xmark"></i> Yopish
+            </button>
+            <img id="lightbox-img" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-2xl shadow-2xl">
+            <p id="lightbox-caption" class="text-white text-center font-semibold mt-3 text-sm sm:text-base"></p>
+        </div>
+    </div>
+
+    <!-- MODAL 6: TASDIQ VA KVITANSIYA XABAR OYNASI -->
+    <div id="success-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 modal-backdrop flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center">
+            <div class="w-16 h-16 rounded-full bg-emerald/15 text-emerald flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 id="success-title" class="text-2xl font-extrabold text-navy mb-2">Muvaffaqiyatli yuborildi!</h3>
+            <p id="success-message" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+            <div class="bg-slate-50 border border-dashed border-slate-300 rounded-xl p-3 mb-6">
+                <span class="text-xs text-slate-500 block">Ro‘yxatga olish raqamingiz:</span>
+                <span id="success-receipt" class="font-mono font-extrabold text-lg text-navy">#M30-2026-8492</span>
+            </div>
+            <button onclick="closeModal('success-modal')" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-3 rounded-xl transition cursor-pointer">
+                Tushunarli
+            </button>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: BARCHA INTERAKTIV FUNKSIYALAR VA MA'LUMOTLAR BAZASI        -->
+    <!-- ===================================================================== -->
+    <script>
+        // 1. SINFLAR VA DARS JADVALI MA'LUMOTLARI
+        const classesData = {
+            boshlangich: {
+                '1-"A"': {
+                    teacher: 'Karimova Dilnoza Rustamovna',
+                    subject: 'Oliy toifali boshlang‘ich sinf o‘qituvchisi',
+                    phone: '+998 (90) 215-44-10',
+                    students: '28 nafar',
+                    room: '104-xona',
+                    shift: '1-smena (08:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Alifbe (Savod o‘rgatish)', 'Matematika', 'Tasviriy san’at'],
+                        'Seshanba': ['Matematika', 'Yozuv', 'Atrofimizdagi olam', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Alifbe', 'Matematika', 'Musiqa', 'Texnologiya'],
+                        'Payshanba': ['Yozuv', 'Matematika', 'Ingliz tili (o‘yin shaklida)', 'Jismoniy tarbiya'],
+                        'Juma': ['Alifbe', 'Matematika', 'Odobnoma', 'Sinov mashg‘uloti'],
+                        'Shanba': ['Kitobxonlik soati', 'Mantiqiy o‘yinlar', 'To‘garak mashg‘uloti', '—']
+                    }
+                },
+                '4-"B"': {
+                    teacher: 'Xolmatova Gulbahor Akramovna',
+                    subject: '1-toifali boshlang‘ich sinf o‘qituvchisi',
+                    phone: '+998 (91) 480-12-34',
+                    students: '30 nafar',
+                    room: '108-xona',
+                    shift: '1-smena (08:00)',
+                    schedule: {
+                        'Dushanba': ['Tarbiya', 'Ona tili', 'Matematika', 'Ingliz tili', 'Jismoniy tarbiya'],
+                        'Seshanba': ['O‘qish savodxonligi', 'Matematika', 'Tabiiy fan', 'Musiqa', 'Texnologiya'],
+                        'Chorshanba': ['Ona tili', 'Matematika', 'Ingliz tili', 'Tasviriy san’at', '—'],
+                        'Payshanba': ['O‘qish savodxonligi', 'Matematika', 'Rus tili', 'Jismoniy tarbiya', '—'],
+                        'Juma': ['Ona tili', 'Tabiiy fan', 'Informatika asoslari', 'O‘qish savodxonligi', '—'],
+                        'Shanba': ['Matematika (mantiq)', 'Rus tili', 'Sinf soati', '—', '—']
+                    }
+                }
+            },
+            orta: {
+                '5-"A"': {
+                    teacher: 'Yusupov Sherzod Bahodirovich',
+                    subject: 'Matematika fani o‘qituvchisi (Oliy toifa)',
+                    phone: '+998 (93) 612-88-90',
+                    students: '31 nafar',
+                    room: '205-xona',
+                    shift: '2-smena (13:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Matematika', 'Ona tili', 'Ingliz tili', 'Tarix'],
+                        'Seshanba': ['Matematika', 'Adabiyot', 'Tabiiy fan (Science)', 'Rus tili', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Informatika', 'Matematika', 'Ingliz tili', 'Ona tili', 'Texnologiya'],
+                        'Payshanba': ['Tarix', 'Matematika', 'Rus tili', 'Tasviriy san’at', 'Musiqa'],
+                        'Juma': ['Ona tili', 'Adabiyot', 'Ingliz tili', 'Tabiiy fan', 'Jismoniy tarbiya'],
+                        'Shanba': ['Matematika', 'Tarbiya', 'Sinf soati', '—', '—']
+                    }
+                },
+                '7-"V"': {
+                    teacher: 'Rahmonova Nodira Shavkatovna',
+                    subject: 'Ingliz tili fani o‘qituvchisi (C1 sertifikat)',
+                    phone: '+998 (94) 301-55-77',
+                    students: '29 nafar',
+                    room: '212-xona',
+                    shift: '2-smena (13:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Algebra', 'Ingliz tili', 'Fizika', 'Ona tili', 'Tarix'],
+                        'Seshanba': ['Geometriya', 'Biologiya', 'Rus tili', 'Adabiyot', 'Informatika', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Algebra', 'Kimyo', 'Ingliz tili', 'Geografiya', 'Ona tili', '—'],
+                        'Payshanba': ['Fizika', 'Geometriya', 'O‘zbekiston tarixi', 'Ingliz tili', 'Texnologiya', '—'],
+                        'Juma': ['Algebra', 'Biologiya', 'Rus tili', 'Adabiyot', 'Jismoniy tarbiya', '—'],
+                        'Shanba': ['Kimyo', 'Geografiya', 'Tarbiya', 'Sinf soati', '—', '—']
+                    }
+                },
+                '9-"B"': {
+                    teacher: 'Ismoilov Jamshidbek Anvarovich',
+                    subject: 'Informatika va AT fani o‘qituvchisi',
+                    phone: '+998 (99) 845-30-19',
+                    students: '27 nafar',
+                    room: '302-xona (IT)',
+                    shift: '1-smena (08:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Algebra', 'Informatika', 'Ingliz tili', 'O‘zbekiston tarixi', 'Fizika'],
+                        'Seshanba': ['Geometriya', 'Kimyo', 'Ona tili', 'Rus tili', 'Biologiya', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Algebra', 'Fizika', 'Ingliz tili', 'Adabiyot', 'Huquq asoslari', 'Geografiya'],
+                        'Payshanba': ['Informatika', 'Geometriya', 'Jahon tarixi', 'Kimyo', 'Ona tili', 'Chizmachilik'],
+                        'Juma': ['Algebra', 'Biologiya', 'Ingliz tili', 'Iqtisodiy bilim', 'Jismoniy tarbiya', '—'],
+                        'Shanba': ['Adabiyot', 'Rus tili', 'Tarbiya', 'Kasbga yo‘naltirish', '—', '—']
+                    }
+                }
+            },
+            yuqori: {
+                '11-"A"': {
+                    teacher: 'Sobirova Muhayyo Turg‘unovna',
+                    subject: 'Ona tili va adabiyoti fani o‘qituvchisi (Oliy toifa)',
+                    phone: '+998 (90) 774-11-22',
+                    students: '26 nafar',
+                    room: '306-xona',
+                    shift: '1-smena (08:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Algebra (chuqurlashtirilgan)', 'Ingliz tili (IELTS)', 'Ona tili', 'Fizika', 'Tarix'],
+                        'Seshanba': ['Geometriya', 'Informatika (Python)', 'Adabiyot', 'Kimyo', 'CHQBT', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Algebra', 'Ingliz tili', 'Biologiya', 'O‘zbekiston tarixi', 'Ona tili', '—'],
+                        'Payshanba': ['Fizika', 'Geometriya', 'Rus tili', 'Huquq asoslari', 'Informatika', '—'],
+                        'Juma': ['Algebra', 'Ingliz tili', 'Adabiyot', 'Astronomiya', 'Jismoniy tarbiya', '—'],
+                        'Shanba': ['DTM tayyorlov testi', 'Tarbiya', 'Sinf soati', '—', '—', '—']
+                    }
+                },
+                '11-"B"': {
+                    teacher: 'G‘aniyev Otabek Murodovich',
+                    subject: 'Kimyo va biologiya fani o‘qituvchisi (Oliy toifa)',
+                    phone: '+998 (91) 605-99-00',
+                    students: '25 nafar',
+                    room: '310-xona (Lab)',
+                    shift: '1-smena (08:00)',
+                    schedule: {
+                        'Dushanba': ['Kelajak soati', 'Kimyo (amaliyot)', 'Biologiya', 'Ona tili', 'Algebra', 'Ingliz tili'],
+                        'Seshanba': ['Biologiya', 'Kimyo', 'Tarix', 'Geometriya', 'CHQBT', 'Jismoniy tarbiya'],
+                        'Chorshanba': ['Ona tili', 'Ingliz tili', 'Fizika', 'Adabiyot', 'Informatika', '—'],
+                        'Payshanba': ['Kimyo', 'Biologiya', 'Rus tili', 'Huquq asoslari', 'Algebra', '—'],
+                        'Juma': ['Ingliz tili', 'O‘zbekiston tarixi', 'Astronomiya', 'Adabiyot', 'Jismoniy tarbiya', '—'],
+                        'Shanba': ['Tibbiyot OTM test tahlili', 'Tarbiya', 'Sinf soati', '—', '—', '—']
+                    }
+                }
+            }
+        };
+
+        let currentStage = 'boshlangich';
+        let currentClass = '1-"A"';
+
+        function selectStage(stage) {
+            currentStage = stage;
+            // Tugma stillarini yangilash
+            document.querySelectorAll('.stage-btn').forEach(btn => {
+                btn.classList.remove('bg-navy', 'text-white', 'shadow-md');
+                btn.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            const activeBtn = document.getElementById('stage-' + stage);
+            activeBtn.classList.remove('bg-slate-100', 'text-slate-700');
+            activeBtn.classList.add('bg-navy', 'text-white', 'shadow-md');
+
+            // Shu bosqichdagi birinchi sinfni tanlash
+            const classNames = Object.keys(classesData[stage]);
+            currentClass = classNames[0];
+            renderClassButtons();
+            renderTimetable();
+        }
+
+        function renderClassButtons() {
+            const container = document.getElementById('class-buttons-container');
+            container.innerHTML = '';
+            const classNames = Object.keys(classesData[currentStage]);
+
+            classNames.forEach(cls => {
+                const isSelected = cls === currentClass;
+                const btn = document.createElement('button');
+                btn.textContent = cls + ' sinf';
+                btn.className = `px-5 py-2 rounded-xl font-bold text-sm transition cursor-pointer ${
+                    isSelected
+                        ? 'bg-gold text-navy shadow-md ring-2 ring-gold/50'
+                        : 'bg-white border border-slate-300 text-slate-700 hover:border-navy hover:text-navy'
+                }`;
+                btn.onclick = () => {
+                    currentClass = cls;
+                    renderClassButtons();
+                    renderTimetable();
+                };
+                container.appendChild(btn);
+            });
+        }
+
+        function renderTimetable() {
+            const data = classesData[currentStage][currentClass];
+            if (!data) return;
+
+            document.getElementById('selected-class-badge').textContent = currentClass;
+            document.getElementById('selected-class-title').textContent = currentClass + ' sinf';
+            document.getElementById('selected-class-shift').textContent = data.shift;
+            document.getElementById('selected-class-teacher').textContent = data.teacher;
+            document.getElementById('selected-class-subject').textContent = data.subject;
+            document.getElementById('selected-class-phone').href = 'tel:' + data.phone.replace(/[^0-9+]/g, '');
+            document.getElementById('selected-class-phone').querySelector('span').textContent = data.phone;
+            document.getElementById('selected-class-students').textContent = data.students;
+            document.getElementById('selected-class-room').textContent = data.room;
+
+            const grid = document.getElementById('timetable-grid');
+            grid.innerHTML = '';
+
+            const days = Object.keys(data.schedule);
+            days.forEach(day => {
+                const lessons = data.schedule[day];
+                let rowsHtml = '';
+                lessons.forEach((subject, idx) => {
+                    const isEmpty = subject === '—';
+                    rowsHtml += `
+                        <li class="flex items-center justify-between py-2.5 px-3 rounded-xl ${idx % 2 === 0 ? 'bg-slate-50' : 'bg-white'}">
+                            <div class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-lg bg-navy/10 text-navy font-bold text-xs flex items-center justify-center">${idx + 1}</span>
+                                <span class="text-sm font-semibold ${isEmpty ? 'text-slate-400' : 'text-slate-800'}">${subject}</span>
+                            </div>
+                            <span class="text-[11px] text-slate-400 font-medium">${idx + 1}-soat</span>
+                        </li>
+                    `;
+                });
+
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:border-navy/30 transition';
+                card.innerHTML = `
+                    <div class="bg-navy text-white px-5 py-3.5 flex justify-between items-center">
+                        <h4 class="font-bold text-base">${day}</h4>
+                        <span class="text-xs text-gold font-semibold">${lessons.filter(l => l !== '—').length} ta dars</span>
+                    </div>
+                    <ul class="p-3 space-y-1">
+                        ${rowsHtml}
+                    </ul>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // 2. TO'GARAKLAR MA'LUMOTLARI VA RO'YXATDAN O'TISH
+        const clubsData = [
+            {
+                id: 'math',
+                title: 'Matematika va Mantiq (Olimpiadaga tayyorlov)',
+                teacher: 'Yusupov Sherzod Bahodirovich',
+                schedule: 'Dush, Chor, Jum | 14:30 – 16:00',
+                spots: 6,
+                icon: 'fa-square-root-variable',
+                color: 'bg-navy text-gold'
+            },
+            {
+                id: 'english',
+                title: 'Ingliz tili (IELTS / CEFR)',
+                teacher: 'Rahmonova Nodira Shavkatovna',
+                schedule: 'Sesh, Pay, Shan | 14:00 – 15:30',
+                spots: 4,
+                icon: 'fa-language',
+                color: 'bg-blue-600 text-white'
+            },
+            {
+                id: 'russian',
+                title: 'Rus tili va Adabiyoti',
+                teacher: 'Tursunova Svetlana Nikolayevna',
+                schedule: 'Dush, Pay | 15:00 – 16:30',
+                spots: 8,
+                icon: 'fa-book-open-reader',
+                color: 'bg-amber-500 text-navy'
+            },
+            {
+                id: 'it',
+                title: 'IT, Dasturlash va Robototexnika',
+                teacher: 'Ismoilov Jamshidbek Anvarovich',
+                schedule: 'Sesh, Jum, Shan | 14:30 – 16:30',
+                spots: 5,
+                icon: 'fa-robot',
+                color: 'bg-emerald text-white'
+            },
+            {
+                id: 'science',
+                title: 'Fizika va Kimyo amaliyoti',
+                teacher: 'G‘aniyev Otabek Murodovich',
+                schedule: 'Chor, Shan | 14:00 – 15:30',
+                spots: 7,
+                icon: 'fa-atom',
+                color: 'bg-purple-600 text-white'
+            },
+            {
+                id: 'sport',
+                title: 'Shaxmat, Futbol, Voleybol va Kurash',
+                teacher: 'Mamatqulov Rustamjon Sobirovich',
+                schedule: 'Har kuni | 15:30 – 17:30',
+                spots: 12,
+                icon: 'fa-medal',
+                color: 'bg-rose-600 text-white'
+            }
+        ];
+
+        function renderClubs() {
+            const container = document.getElementById('clubs-container');
+            const select = document.getElementById('club-select');
+            container.innerHTML = '';
+            select.innerHTML = '';
+
+            clubsData.forEach(club => {
+                // Modal selectga qo'shish
+                const opt = document.createElement('option');
+                opt.value = club.id;
+                opt.textContent = `${club.title} (${club.spots} ta bo‘sh o‘rin)`;
+                select.appendChild(opt);
+
+                // Kartochka yaratish
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-2xl ${club.color} flex items-center justify-center text-xl shadow-sm">
+                                <i class="fa-solid ${club.icon}"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1.5 rounded-full ${club.spots > 0 ? 'bg-emerald/15 text-emerald' : 'bg-red-100 text-red-600'}">
+                                ${club.spots > 0 ? `${club.spots} ta bo‘sh o‘rin` : 'Joylar to‘lgan'}
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-navy leading-snug mb-3">${club.title}</h3>
+                        <div class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <p class="flex items-center gap-2">
+                                <i class="fa-solid fa-user-tie text-gold w-4"></i>
+                                <span><strong>Ustoz:</strong> ${club.teacher}</span>
+                            </p>
+                            <p class="flex items-center gap-2">
+                                <i class="fa-regular fa-clock text-navy w-4"></i>
+                                <span><strong>Vaqti:</strong> ${club.schedule}</span>
+                            </p>
+                        </div>
+                    </div>
+                    <button onclick="openClubModal('${club.id}')" ${club.spots === 0 ? 'disabled' : ''} class="w-full bg-emerald hover:bg-emerald-hover disabled:bg-slate-300 text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Yozilish</span>
+                    </button>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function openClubModal(clubId) {
+            if (clubId) {
+                document.getElementById('club-select').value = clubId;
+            }
+            document.getElementById('club-modal').classList.remove('hidden');
+        }
+
+        function handleClubSubmit(e) {
+            e.preventDefault();
+            const studentName = document.getElementById('club-student-name').value;
+            const grade = document.getElementById('club-student-grade').value;
+            const clubId = document.getElementById('club-select').value;
+            const clubObj = clubsData.find(c => c.id === clubId);
+
+            if (clubObj && clubObj.spots > 0) {
+                clubObj.spots -= 1;
+                renderClubs();
+            }
+
+            closeModal('club-modal');
+            document.getElementById('club-form').reset();
+
+            showSuccess(
+                'To‘garakka arizangiz qabul qilindi!',
+                `Hurmatli ota-ona, ${grade} o‘quvchisi <strong>${studentName}</strong> "<strong>${clubObj ? clubObj.title : ''}</strong>" to‘garagiga muvaffaqiyatli ro‘yxatga olindi. Ustoz tez orada siz bilan bog‘lanadi.`
+            );
+        }
+
+        // 3. USTOZLAR JAMOASI VA FILTR
+        const teachersData = [
+            {
+                name: 'Abdullayev Bahromjon Qodirovich',
+                role: 'Maktab direktori',
+                category: 'rahbariyat',
+                qualification: 'Oliy toifa | Xalq ta’limi a’lochisi',
+                exp: '24 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Jo‘rayeva Matluba Erkinovna',
+                role: 'O‘quv ishlari bo‘yicha direktor o‘rinbosari',
+                category: 'rahbariyat',
+                qualification: 'Oliy toifa',
+                exp: '19 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Yusupov Sherzod Bahodirovich',
+                role: 'Matematika fani o‘qituvchisi',
+                category: 'aniq',
+                qualification: 'Oliy toifa | Milliy sertifikat A+',
+                exp: '16 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Ismoilov Jamshidbek Anvarovich',
+                role: 'Informatika va Robototexnika o‘qituvchisi',
+                category: 'aniq',
+                qualification: '1-toifa | IT-Park mentori',
+                exp: '9 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Rahmonova Nodira Shavkatovna',
+                role: 'Ingliz tili fani o‘qituvchisi',
+                category: 'tillar',
+                qualification: 'Oliy toifa | IELTS 8.0 (C1)',
+                exp: '12 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Tursunova Svetlana Nikolayevna',
+                role: 'Rus tili va adabiyoti o‘qituvchisi',
+                category: 'tillar',
+                qualification: 'Oliy toifa | TRKI C1',
+                exp: '21 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Karimova Dilnoza Rustamovna',
+                role: 'Boshlang‘ich ta’lim o‘qituvchisi',
+                category: 'boshlangich',
+                qualification: 'Oliy toifa',
+                exp: '18 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                name: 'Xolmatova Gulbahor Akramovna',
+                role: 'Boshlang‘ich ta’lim o‘qituvchisi',
+                category: 'boshlangich',
+                qualification: '1-toifa',
+                exp: '11 yillik tajriba',
+                img: 'https://images.unsplash.com/photo-1598550874175-4d0ef436c909?auto=format&fit=crop&w=400&q=80'
+            }
+        ];
+
+        function filterTeachers(category) {
+            document.querySelectorAll('.teacher-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                    btn.classList.add('bg-navy', 'text-white', 'shadow');
+                } else {
+                    btn.classList.remove('bg-navy', 'text-white', 'shadow');
+                    btn.classList.add('bg-slate-100', 'text-slate-700');
+                }
+            });
+
+            const grid = document.getElementById('teachers-grid');
+            grid.innerHTML = '';
+
+            const filtered = category === 'all' ? teachersData : teachersData.filter(t => t.category === category);
+
+            filtered.forEach(teacher => {
+                const card = document.createElement('div');
+                card.className = 'bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 hover:shadow-lg transition group';
+                card.innerHTML = `
+                    <div class="h-60 overflow-hidden bg-slate-200 relative">
+                        <img src="${teacher.img}" onerror="this.src='https://placehold.co/400x400/0F2C59/FFFFFF?text=Ustoz'" alt="${teacher.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute bottom-3 left-3 bg-navy/90 backdrop-blur text-gold text-[11px] font-bold px-3 py-1 rounded-lg">
+                            ${teacher.exp}
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-extrabold text-navy text-base leading-snug">${teacher.name}</h3>
+                        <p class="text-xs font-semibold text-emerald mt-1">${teacher.role}</p>
+                        <div class="mt-3 pt-3 border-t border-slate-200 flex items-center gap-2 text-xs text-slate-600">
+                            <i class="fa-solid fa-certificate text-gold"></i>
+                            <span>${teacher.qualification}</span>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // 4. ELEKTRON KUTUBXONA MA'LUMOTLARI
+        const booksData = [
+            {
+                title: 'Matematika 5-sinf (Yangi avlod darsligi)',
+                author: 'M.A. Mirzayev va boshqalar | 2024-yil nashri',
+                category: 'darslik',
+                tag: '5-sinf Darslik',
+                desc: 'Natural sonlar, kasrlar, geometrik shakllar va mantiqiy masalalarni o‘z ichiga olgan rasmiy maktab darsligi. Har bir mavzu yakunida amaliy topshiriqlar berilgan.'
+            },
+            {
+                title: 'Informatika va Axborot texnologiyalari 9-sinf',
+                author: 'B. Boltayev, A. Azamatov | 2025-yil nashri',
+                category: 'darslik',
+                tag: '9-sinf Darslik',
+                desc: 'Python dasturlash tili asoslari, algoritmlash, ma’lumotlar bazasi va veb-texnologiyalarni o‘rganish uchun amaliy qo‘llanma.'
+            },
+            {
+                title: 'O‘tkan kunlar (To‘liq roman)',
+                author: 'Abdulla Qodiriy | O‘zbek mumtoz adabiyoti',
+                category: 'badiiy',
+                tag: 'Badiiy adabiyot',
+                desc: 'O‘zbek romanchiligi asoschisi Abdulla Qodiriyning mashhur tarixiy romani. Yuqori sinf o‘quvchilari va barcha kitobxonlar uchun tavsiya etiladi.'
+            },
+            {
+                title: 'Yulduzli tunlar (Bobur haqida roman)',
+                author: 'Pirimqul Qodirov | Tarixiy badiiy asar',
+                category: 'badiiy',
+                tag: 'Badiiy adabiyot',
+                desc: 'Buyuk sarkarda, shoir va davlat arbobi Zahiriddin Muhammad Boburning hayoti va ijodiy faoliyatiga bag‘ishlangan badiiy asar.'
+            },
+            {
+                title: 'DTM 2026: Matematika va Fizika testlar to‘plami',
+                author: 'Bilim va malakalarni baholash agentligi namunasi',
+                category: 'dtm',
+                tag: 'DTM / Testlar',
+                desc: '11-sinf bitiruvchilari uchun OTM kirish imtihonlariga tayyorgarlik ko‘rishga mo‘ljallangan 30 ta variantli namunaviy testlar va javoblar kaliti.'
+            },
+            {
+                title: 'Ingliz tili CEFR B1/B2 va IELTS tayyorlov qo‘llanmasi',
+                author: '30-Maktab Xorijiy tillar kafedrasi',
+                category: 'dtm',
+                tag: 'DTM / Til sertifikati',
+                desc: 'Reading, Listening va Grammar bo‘limlari bo‘yicha mashqlar hamda milliy sertifikat imtihoni namunalari.'
+            }
+        ];
+
+        function filterBooks(cat) {
+            document.querySelectorAll('.book-filter-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+                    btn.classList.add('bg-navy', 'text-white');
+                } else {
+                    btn.classList.remove('bg-navy', 'text-white');
+                    btn.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+                }
+            });
+
+            const grid = document.getElementById('books-grid');
+            grid.innerHTML = '';
+
+            const filtered = cat === 'all' ? booksData : booksData.filter(b => b.category === cat);
+
+            filtered.forEach((book, index) => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold text-navy bg-gold/20 px-3 py-1 rounded-full">${book.tag}</span>
+                            <i class="fa-solid fa-file-pdf text-red-500 text-xl"></i>
+                        </div>
+                        <h3 class="font-extrabold text-navy text-lg leading-snug mb-1.5">${book.title}</h3>
+                        <p class="text-xs text-slate-500 mb-3">${book.author}</p>
+                        <p class="text-xs sm:text-sm text-slate-600 line-clamp-2 mb-5">${book.desc}</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-slate-100">
+                        <button onclick="openBookModal(${booksData.indexOf(book)})" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy font-bold text-xs flex items-center justify-center gap-1.5 transition cursor-pointer">
+                            <i class="fa-regular fa-eye"></i>
+                            <span>O‘qish</span>
+                        </button>
+                        <button onclick="simulateDownload('${book.title}')" class="py-2.5 px-3 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs flex items-center justify-center gap-1.5 transition cursor-pointer">
+                            <i class="fa-solid fa-download text-gold"></i>
+                            <span>Yuklab olish</span>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function openBookModal(idx) {
+            const book = booksData[idx];
+            document.getElementById('book-modal-tag').textContent = book.tag;
+            document.getElementById('book-modal-title').textContent = book.title;
+            document.getElementById('book-modal-author').textContent = book.author;
+            document.getElementById('book-modal-desc').textContent = book.desc;
+            document.getElementById('book-modal').classList.remove('hidden');
+        }
+
+        function simulateDownload(title) {
+            closeModal('book-modal');
+            showSuccess(
+                'Yuklab olish boshlandi!',
+                `"<strong>${title || 'Elektron darslik'}</strong>" PDF shaklda qurilmangizga yuklanmoqda. Marhamat tumani 30-maktab elektron kutubxonasidan foydalanganingiz uchun rahmat!`
+            );
+        }
+
+        // 5. YANGILIKLAR VA MODAL
+        const newsData = [
+            {
+                title: 'Maktabimizda yangi zamonaviy STEM va Robototexnika laboratoriyasi ochildi',
+                date: '24-noyabr, 2026',
+                excerpt: 'Marhamat tumani hokimligi va tuman Maktabgacha va maktab ta’limi bo‘limi ko‘magida 30-maktabda 20 ta zamonaviy kompyuter va Arduino robototexnika jamlanmalari ishga tushirildi.',
+                body: 'Andijon viloyati Marhamat tumani 30-sonli umumta’lim maktabida o‘quvchilarning zamonaviy axborot texnologiyalari va muhandislik fanlariga bo‘lgan qiziqishini oshirish maqsadida yangi STEM laboratoriyasi foydalanishga topshirildi. Endilikda 5–11-sinf o‘quvchilari darsdan tashqari vaqtlarda dasturlash, 3D modellashtirish va robototexnika bo‘yicha amaliy loyihalar yaratishlari mumkin.',
+                img: 'https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                title: 'Fan olimpiadasining tuman bosqichida o‘quvchilarimiz 7 ta faxrli o‘rinni egalladi',
+                date: '18-noyabr, 2026',
+                excerpt: 'Matematika, fizika, kimyo va ingliz tili fanlaridan o‘tkazilgan asosiy fan olimpiadasida maktabimiz terma jamoasi tuman bo‘yicha eng yuqori natijalardan birini qayd etdi.',
+                body: 'Umumta’lim maktablari o‘quvchilari o‘rtasida o‘tkazilgan fan olimpiadasining Marhamat tumani bosqichi yakunlandi. Quvonarlisi, 30-maktabning 4 nafar o‘quvchisi 1-o‘rinni, 3 nafar o‘quvchisi esa 2-o‘rinni egallab, Andijon viloyat bosqichiga yo‘llanmani qo‘lga kiritdi. G‘olib o‘quvchilar va ularning ustozlari maktab ma’muriyati tomonidan faxriy yorliqlar bilan taqdirlandi.',
+                img: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80'
+            }
+        ];
+
+        function renderNews() {
+            const grid = document.getElementById('news-grid');
+            grid.innerHTML = '';
+            newsData.forEach((item, idx) => {
+                const card = document.createElement('article');
+                card.className = 'bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 hover:shadow-lg transition flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="h-52 overflow-hidden bg-slate-200 relative">
+                            <img src="${item.img}" onerror="this.src='https://placehold.co/600x400/0F2C59/FFFFFF?text=Yangilik'" alt="${item.title}" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 bg-navy/90 text-gold text-xs font-bold px-3 py-1 rounded-full">${item.date}</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-extrabold text-navy text-lg leading-snug mb-2.5">${item.title}</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${item.excerpt}</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openNewsModal(${idx})" class="text-navy hover:text-gold font-bold text-sm inline-flex items-center gap-2 transition cursor-pointer">
+                            <span>Batafsil o‘qish</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function openNewsModal(idx) {
+            const item = newsData[idx];
+            document.getElementById('news-modal-img').src = item.img;
+            document.getElementById('news-modal-date').textContent = item.date;
+            document.getElementById('news-modal-title').textContent = item.title;
+            document.getElementById('news-modal-body').textContent = item.body;
+            document.getElementById('news-modal').classList.remove('hidden');
+        }
+
+        // 6. QABUL TABLARI, FAQ, LIGHTBOX VA FORMALAR
+        function switchAdmissionTab(tab) {
+            const btn1 = document.getElementById('tab-btn-1sinf');
+            const btn2 = document.getElementById('tab-btn-kochirish');
+            const content1 = document.getElementById('tab-content-1sinf');
+            const content2 = document.getElementById('tab-content-kochirish');
+
+            if (tab === '1sinf') {
+                btn1.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-gold text-navy transition cursor-pointer';
+                btn2.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer';
+                content1.classList.remove('hidden');
+                content2.classList.add('hidden');
+            } else {
+                btn2.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-gold text-navy transition cursor-pointer';
+                btn1.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer';
+                content2.classList.remove('hidden');
+                content1.classList.add('hidden');
+            }
+        }
+
+        function toggleFaq(id) {
+            const ans = document.getElementById('faq-ans-' + id);
+            const icon = document.getElementById('faq-icon-' + id);
+            ans.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        }
+
+        function openAdmissionModal() {
+            document.getElementById('admission-modal').classList.remove('hidden');
+        }
+
+        function openLightbox(src, caption) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+        }
+
+        function showSuccess(title, htmlMessage) {
+            const randomCode = '#M30-2026-' + Math.floor(1000 + Math.random() * 9000);
+            document.getElementById('success-title').textContent = title;
+            document.getElementById('success-message').innerHTML = htmlMessage;
+            document.getElementById('success-receipt').textContent = randomCode;
+            document.getElementById('success-modal').classList.remove('hidden');
+        }
+
+        function handleAdmissionSubmit(e) {
+            e.preventDefault();
+            const childName = document.getElementById('child-name').value;
+            const parentPhone = document.getElementById('parent-phone').value;
+            closeModal('admission-modal');
+            document.getElementById('admission-form').reset();
+
+            showSuccess(
+                '1-sinfga ariza qabul qilindi!',
+                `Farzandingiz <strong>${childName}</strong> uchun 1-sinfga onlayn ariza muvaffaqiyatli ro‘yxatga olindi. Qabul komissiyasi <strong>${parentPhone}</strong> raqamiga bog‘lanadi.`
+            );
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            const type = document.getElementById('contact-type').value;
+            document.getElementById('contact-form').reset();
+
+            showSuccess(
+                'Murojaatingiz yuborildi!',
+                `Hurmatli <strong>${name}</strong>, sizning "<strong>${type}</strong>" mavzusidagi murojaatingiz direktor virtual qabulxonasiga kelib tushdi.`
+            );
+        }
+
+        // Sahifa yuklanganda barcha bo'limlarni ishga tushirish
+        window.addEventListener('DOMContentLoaded', () => {
+            selectStage('boshlangich');
+            renderClubs();
+            filterTeachers('all');
+            filterBooks('all');
+            renderNews();
+        });
+    </script>
+</body>
+</html>
